@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.csv
+!data/synthetic_upi_transactions.csv
+models/*.joblib
+reports/*.png
+reports/*.json
+.DS_Store
